@@ -1,11 +1,11 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/ilyasNajim/ilyasNajim/main/banner.svg" alt="Ilyas Najim" />
+<img width="100%" src="https://raw.githubusercontent.com/ilyasNajim/ilyasNajim/main/banner-network.svg" alt="Ilyas Najim" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/EMSI-Engineering%20Student-00BFFF?style=for-the-badge&logo=googlescholar&logoColor=05070D&labelColor=00BFFF" />
-<img src="https://img.shields.io/badge/DUT%20IATE-EST%20Mekn%C3%A8s-8A2BE2?style=for-the-badge&logo=bookstack&logoColor=white" />
+<img src="https://img.shields.io/badge/EMSI-Engineering%20Student-7FD3FF?style=for-the-badge&logo=googlescholar&logoColor=05070D&labelColor=7FD3FF" />
+<img src="https://img.shields.io/badge/DUT%20IATE-EST%20Mekn%C3%A8s-1F6FEB?style=for-the-badge&logo=bookstack&logoColor=white" />
 <img src="https://img.shields.io/badge/Open%20to-AI%2FML%20Internships-2EA44F?style=for-the-badge" />
 
 <br/><br/>
