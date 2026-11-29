@@ -31,16 +31,6 @@ I like building things that work from end to end: an IoT intrusion-detection sys
   <img src="https://skillicons.dev/icons?i=python,java,cpp,php,js,ts,react,html,css,fastapi,tensorflow,sklearn,opencv,mysql,git,github,docker,linux&theme=dark&perline=9" alt="Technologies" />
 </p>
 
-## Projects
-
-| Project | Description | Stack |
-| :-- | :-- | :-- |
-| [MQTT-IDS](https://github.com/ilyasNajim/iot-mqtt-intrusion-detection) | Intrusion detection for MQTT-based IoT: ESP32 and DHT22 sensor, XGBoost and Autoencoder models, real-time React dashboard. Built with Mohamed Fettache. | Python, FastAPI, React, ESP32, MQTT |
-| [Computer Vision from Scratch](https://github.com/ilyasNajim/computer-vision-from-scratch) | Image segmentation and contour detection implemented from scratch, with a graphical interface. | Python, NumPy, Pillow, CustomTkinter |
-| [BMW Website](https://github.com/ilyasNajim/bmw-website) | Responsive single-page showroom concept: catalogue with filters, carousels, animated statistics, FAQ and contact form. | HTML, CSS, JavaScript |
-| [Todo ReactJS](https://github.com/ilyasNajim/todo-reactjs) | Task manager with priorities, filters, multi-selection and local storage. | React 19, TypeScript, Vite, Tailwind CSS, DaisyUI |
-| [Simple Calculator](https://github.com/ilyasNajim/simple-calculator) | Dark-themed calculator with the four operations and decimal numbers. | HTML, CSS, JavaScript |
-
 ## Stats
 
 <div align="center">
