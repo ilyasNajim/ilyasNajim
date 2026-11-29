@@ -4,12 +4,6 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/EMSI-Engineering%20Student-7FD3FF?style=for-the-badge&logo=googlescholar&logoColor=05070D&labelColor=7FD3FF" />
-<img src="https://img.shields.io/badge/DUT%20IATE-EST%20Mekn%C3%A8s-1F6FEB?style=for-the-badge&logo=bookstack&logoColor=white" />
-<img src="https://img.shields.io/badge/Open%20to-AI%2FML%20Internships-2EA44F?style=for-the-badge" />
-
-<br/><br/>
-
 <a href="https://www.linkedin.com/in/ilyas-najim-050215359/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://www.instagram.com/najim.ilyass/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
