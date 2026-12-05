@@ -33,12 +33,7 @@ I like building things that work from end to end: an IoT intrusion-detection sys
 
 <br/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ilyasNajim&show_icons=true&hide_border=true&border_radius=12&bg_color=30,05070D,0B2A44&title_color=7FD3FF&icon_color=7FD3FF&text_color=E6EDF3&ring_color=7FD3FF" alt="GitHub Stats" />
 <img height="170" src="https://streak-stats.demolab.com/?user=ilyasNajim&hide_border=true&border_radius=12&background=05070D&stroke=0B2A44&ring=7FD3FF&fire=7FD3FF&currStreakLabel=7FD3FF&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=7FD3FF&dates=7FD3FF" alt="Streak" />
-
-<br/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilyasNajim&layout=compact&langs_count=8&hide_border=true&border_radius=12&bg_color=30,05070D,0B2A44&title_color=7FD3FF&text_color=E6EDF3" alt="Top Languages" />
 
 <br/>
 
