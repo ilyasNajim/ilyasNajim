@@ -25,24 +25,14 @@ I like building things that work from end to end: an IoT intrusion-detection sys
   <img src="https://skillicons.dev/icons?i=python,java,cpp,php,js,ts,react,html,css,fastapi,tensorflow,sklearn,opencv,mysql,git,github,docker,linux&theme=dark&perline=9" alt="Technologies" />
 </p>
 
-## Stats
+## Activity
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2400&pause=600&color=7FD3FF&background=05070D00&center=true&vCenter=true&width=700&height=34&lines=%24+gh+api+%2Fusers%2FilyasNajim%2Fstats;%3E+fetching+contribution+data+..." alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/ilyasNajim/ilyasNajim/main/activity-3d.svg" alt="3D contribution calendar" />
 
-<br/>
+<br/><br/>
 
-<img height="170" src="https://streak-stats.demolab.com/?user=ilyasNajim&hide_border=true&border_radius=12&background=05070D&stroke=0B2A44&ring=7FD3FF&fire=7FD3FF&currStreakLabel=7FD3FF&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=7FD3FF&dates=7FD3FF" alt="Streak" />
-
-<br/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ilyasNajim&theme=github_dark" alt="Repos per language" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ilyasNajim&theme=github_dark" alt="Most commit language" />
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ilyasNajim&theme=github_dark" alt="Stats" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ilyasNajim&theme=github_dark&utcOffset=1" alt="Productive time" />
-
-<img width="100%" src="https://raw.githubusercontent.com/ilyasNajim/ilyasNajim/main/divider.svg" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/ilyasNajim/ilyasNajim/main/languages-rings.svg" alt="Main language of each project" />
 
 </div>
