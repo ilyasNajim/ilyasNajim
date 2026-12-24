@@ -130,7 +130,7 @@
 <g class="stat" style="animation-delay:.45s">
   <text x="52" y="324" font-size="30" font-weight="800">4</text>
   <text class="mono" x="52" y="344" font-size="11" letter-spacing="3" fill-opacity=".7">LONGEST STREAK</text>
-  <text x="232" y="324" font-size="30" font-weight="800">2</text>
+  <text x="232" y="324" font-size="30" font-weight="800">0</text>
   <text class="mono" x="232" y="344" font-size="11" letter-spacing="3" fill-opacity=".7">CURRENT STREAK</text>
 </g>
 <polygon points="831.6,162.8 844.1,170.0 831.6,177.2 819.2,170.0" fill="#10263b" stroke="#7fd3ff" stroke-opacity=".10" stroke-width=".6"/>
@@ -147,6 +147,7 @@
 <g style="transform-origin:803.9px 209.2px;animation:rise 1.2s cubic-bezier(.2,.8,.2,1) both;animation-delay:1.00s"><polygon points="791.4,202.0 803.9,209.2 803.9,193.4 791.4,186.2" fill="#2b78a3"/><polygon points="803.9,209.2 816.4,202.0 816.4,186.2 803.9,193.4" fill="#348db9"/><polygon points="803.9,179.0 816.4,186.2 803.9,193.4 791.4,186.2" fill="#3fa0d6"/></g>
 <g style="transform-origin:831.6px 209.2px;animation:rise 1.2s cubic-bezier(.2,.8,.2,1) both;animation-delay:1.06s"><polygon points="819.2,202.0 831.6,209.2 831.6,193.4 819.2,186.2" fill="#2b78a3"/><polygon points="831.6,209.2 844.1,202.0 844.1,186.2 831.6,193.4" fill="#348db9"/><polygon points="831.6,179.0 844.1,186.2 831.6,193.4 819.2,186.2" fill="#3fa0d6"/></g>
 <polygon points="859.3,194.8 871.8,202.0 859.3,209.2 846.9,202.0" fill="#10263b" stroke="#7fd3ff" stroke-opacity=".10" stroke-width=".6"/>
+<polygon points="887.1,194.8 899.5,202.0 887.1,209.2 874.6,202.0" fill="#10263b" stroke="#7fd3ff" stroke-opacity=".10" stroke-width=".6"/>
 <polygon points="762.4,202.8 774.8,210.0 762.4,217.2 749.9,210.0" fill="#10263b" stroke="#7fd3ff" stroke-opacity=".10" stroke-width=".6"/>
 <polygon points="790.1,202.8 802.5,210.0 790.1,217.2 777.6,210.0" fill="#10263b" stroke="#7fd3ff" stroke-opacity=".10" stroke-width=".6"/>
 <g style="transform-origin:817.8px 217.2px;animation:rise 1.2s cubic-bezier(.2,.8,.2,1) both;animation-delay:1.01s"><polygon points="805.3,210.0 817.8,217.2 817.8,190.6 805.3,183.4" fill="#4fa8d4"/><polygon points="817.8,217.2 830.2,210.0 830.2,183.4 817.8,190.6" fill="#66bfe8"/><polygon points="817.8,176.2 830.2,183.4 817.8,190.6 805.3,183.4" fill="#7fd3ff"/></g>
