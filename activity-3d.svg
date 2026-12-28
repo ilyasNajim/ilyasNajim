@@ -135,6 +135,7 @@
 </g>
 <polygon points="831.6,162.8 844.1,170.0 831.6,177.2 819.2,170.0" fill="#10263b" stroke="#7fd3ff" stroke-opacity=".10" stroke-width=".6"/>
 <polygon points="817.8,170.8 830.2,178.0 817.8,185.2 805.3,178.0" fill="#10263b" stroke="#7fd3ff" stroke-opacity=".10" stroke-width=".6"/>
+<polygon points="845.5,170.8 858.0,178.0 845.5,185.2 833.0,178.0" fill="#10263b" stroke="#7fd3ff" stroke-opacity=".10" stroke-width=".6"/>
 <polygon points="803.9,178.8 816.4,186.0 803.9,193.2 791.4,186.0" fill="#10263b" stroke="#7fd3ff" stroke-opacity=".10" stroke-width=".6"/>
 <g style="transform-origin:831.6px 193.2px;animation:rise 1.2s cubic-bezier(.2,.8,.2,1) both;animation-delay:1.09s"><polygon points="819.2,186.0 831.6,193.2 831.6,155.8 819.2,148.6" fill="#8fd2f0"/><polygon points="831.6,193.2 844.1,186.0 844.1,148.6 831.6,155.8" fill="#b3e5f8"/><polygon points="831.6,141.4 844.1,148.6 831.6,155.8 819.2,148.6" fill="#e2f7ff"/></g>
 <polygon points="790.1,186.8 802.5,194.0 790.1,201.2 777.6,194.0" fill="#10263b" stroke="#7fd3ff" stroke-opacity=".10" stroke-width=".6"/>
